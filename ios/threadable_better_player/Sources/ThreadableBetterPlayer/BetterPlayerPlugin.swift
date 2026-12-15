@@ -183,7 +183,7 @@ public final class BetterPlayerPlugin: NSObject, FlutterPlugin, FlutterPlatformV
     private func setDataSource(
         argsMap: [String: Any],
         player: BetterPlayer,
-        result: FlutterResult
+        result: @escaping FlutterResult
     ) {
         disposeNotificationData(player)
         player.clear()

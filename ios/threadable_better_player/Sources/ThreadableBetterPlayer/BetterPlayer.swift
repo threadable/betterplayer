@@ -884,7 +884,7 @@ final class BetterPlayer: NSObject, FlutterPlatformView, FlutterStreamHandler, A
         player.volume = Float(min(max(volume, 0.0), 1.0))
     }
 
-    func setSpeed(_ speed: Double, result: FlutterResult) {
+    func setSpeed(_ speed: Double, result: @escaping FlutterResult) {
         if speed == 1.0 || speed == 0.0 {
             playerRate = 1
             result(nil)
