@@ -1,3 +1,7 @@
+## 3.0.4
+
+- Fixed iOS compilation for asynchronous data-source and playback-speed callbacks.
+
 ## 3.0.0
 - Breaking: Raised the minimum supported iOS version to 15.0.
 - Fixed AVAudioSession activation and deactivation on the main thread.
