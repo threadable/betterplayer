@@ -1,3 +1,7 @@
+## 3.0.5
+
+- Fixed Android source-set configuration with Android Gradle Plugin 9.3.
+
 ## 3.0.4
 
 - Fixed iOS compilation for asynchronous data-source and playback-speed callbacks.
